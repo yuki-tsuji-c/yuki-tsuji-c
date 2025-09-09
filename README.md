@@ -84,3 +84,9 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=yuki-tsuji-c&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
+
+## 📊 Profile 3D
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/yuki-tsuji-c/yuki-tsuji-c/profile-3d-contrib/profile-3d-contrib.svg" alt="3D Profile" width="700" />
+</div>
