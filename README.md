@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D9FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Ruby+%26+Rails+Expert;Modern+Frontend+Enthusiast" alt="Typing SVG" />
 </div>
 
-## �� About Me
+## 😄 About Me
 
 - 🔭 I'm currently working on **full-stack web applications**
 - 🌱 I'm currently learning **advanced React patterns and Supabase integrations**
@@ -49,7 +49,7 @@
   <img src="https://github-profile-trophy.vercel.app/?username=yuki-tsuji-c&theme=juicyfresh&no-bg=true" alt="Trophy" />
 </div>
 
-## �� Streak Stats
+## 🧪 Streak Stats
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuki-tsuji-c&theme=chartreuse-dark" alt="GitHub Streak" />
@@ -61,22 +61,6 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=yuki-tsuji-c&theme=chartreuse-dark" alt="Activity Graph" />
 </div>
 
-## 🚀 Featured Projects
-
-### [Rails + React + Supabase App](https://github.com/yuki-tsuji-c/rails-react-supabase-app)
-A full-stack web application built with Ruby on Rails API, React frontend, and Supabase for authentication and database management.
-
-**Tech Stack:** Ruby on Rails, React, TypeScript, Supabase, PostgreSQL
-
-### [Modern React Portfolio](https://github.com/yuki-tsuji-c/react-portfolio)
-A modern, responsive portfolio website built with React, Vite, and TypeScript.
-
-**Tech Stack:** React, TypeScript, Vite, Styled Components
-
-### [Rails API with jQuery Frontend](https://github.com/yuki-tsuji-c/rails-jquery-app)
-A traditional web application using Rails as API and jQuery for frontend interactions.
-
-**Tech Stack:** Ruby on Rails, JavaScript, jQuery, PostgreSQL
 
 ## 🤝 Connect with me
 
