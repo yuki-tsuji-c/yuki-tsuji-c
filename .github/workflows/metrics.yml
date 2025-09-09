@@ -20,7 +20,6 @@ jobs:
           user: yuki-tsuji-c
           filename: output/metrics.base.svg
           base: header, activity, community, repositories, metadata
-          theme: chartreuse-dark
           plugin_achievements: yes
           plugin_achievements_threshold: A
           plugin_achievements_secrets: yes
